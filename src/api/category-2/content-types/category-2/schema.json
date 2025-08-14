@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "category_2s",
+  "info": {
+    "singularName": "category-2",
+    "pluralName": "category-2s",
+    "displayName": "Category (2)"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "restaurants": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::restaurant.restaurant",
+      "inversedBy": "category_2s"
+    }
+  }
+}
